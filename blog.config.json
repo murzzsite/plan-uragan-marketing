@@ -23,7 +23,11 @@
   "homeLatest": 3,
   "staticPages": [
     "/",
-    "/privacy.html"
+    "/privacy.html",
+    "/marketingovaya-strategiya.html",
+    "/brending.html",
+    "/kompleksnyj-marketing.html",
+    "/diagnostika-marketinga.html"
   ],
   "indexNowKey": "3c2a5df9e00f89d194745b0be26064f5",
   "previewSecret": "0372a282336cf24a",
